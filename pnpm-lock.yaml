@@ -18,8 +18,8 @@ importers:
         specifier: ^6.2.0
         version: 6.2.0
       '@sapphire/framework':
-        specifier: ^5.5.1
-        version: 5.5.1
+        specifier: ^6.0.0
+        version: 6.0.0(discord.js@14.27.0)
       '@sapphire/utilities':
         specifier: ^3.18.3
         version: 3.18.3
@@ -187,6 +187,10 @@ packages:
 
   '@discordjs/builders@1.14.1':
     resolution: {integrity: sha512-gSKkhXLqs96TCzk66VZuHHl8z2bQMJFGwrXC0f33ngK+FLNau4hU1PYny3DNJfNdSH+gVMzE85/d5FQ2BpcNwQ==}
+    engines: {node: '>=16.11.0'}
+
+  '@discordjs/builders@1.15.0':
+    resolution: {integrity: sha512-AifaDWTw6WUDhKBn8E6mwwoyjDAcfsYq+ZE0nKSu1dMH1NLR22D3hGkNx+ctEv8NqHEHdAZnP5REteHDmn1lkA==}
     engines: {node: '>=16.11.0'}
 
   '@discordjs/collection@1.5.3':
@@ -387,41 +391,39 @@ packages:
     resolution: {integrity: sha512-st1DNDCNoZaZYz3fgCA99W87Bhe6XqM8y0G+Z9NBOBEqvOYkVNGcPMDrMiaZrPD9Z471k8fpLqJVUNSuWUx8Hg==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/discord-utilities@3.5.0':
-    resolution: {integrity: sha512-H4SY5KTVDZrqA5QG7ob6etwqhdOb3TRSY2wv56f0tiobUdIr0irlrYvdmr8Kg/FRxWU+aiHDIISWGG5vBuxOGw==}
+  '@sapphire/discord-utilities@5.0.0':
+    resolution: {integrity: sha512-9W+Mx0oKs+yuDC5Y/Fm9zXsnbGzIHed/QPRUHo5MziarxFJUZ6ZRopiFKy3s6dfdspYweISJs3R7efmmoV3flw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
+
+  '@sapphire/discord.js-utilities@8.0.0':
+    resolution: {integrity: sha512-1d7eiMqC2iQKDSOnsLHuDr3uqB3x3CUTGhCZtvIWDJgdP6Mesd+Ado1nQ5/FMpuFWsumP7Lojy246tA94PFSlg==}
+    engines: {node: '>=24.0.0', npm: '>=11.0.0'}
+    peerDependencies:
+      discord.js: '*'
+
+  '@sapphire/duration@2.0.0':
+    resolution: {integrity: sha512-nkksFA1WSzdNcNoh05JCtwPcGbtU0lTZZGdbNgoEhX9xTC3svBEJJN881T+wFmB3RpnOONEcxp/6pv7el7dZyw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
+
+  '@sapphire/framework@6.0.0':
+    resolution: {integrity: sha512-2i+QE6EuGJnpSDlCd1hTTWpnfdtlmmaF5oBo8uTfVv3N5OGWaCT9UPjRZ8Po7TD9xpWj5VfJFBS3zI6bU+UPvQ==}
+    engines: {node: '>=24.0.0', npm: '>=11.0.0'}
+
+  '@sapphire/lexure@2.0.0':
+    resolution: {integrity: sha512-vd+WR+lg68EwmJaNvx7GB2rUomtrz3NeX3GvI4ruuvWy8ASG53mdCw1YfQse94hzCY10nSMl/uS3Ml2fCLNVOw==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
+
+  '@sapphire/pieces@5.0.2':
+    resolution: {integrity: sha512-p1VjNB4FsYDirrJGh/MGnMfG4Qp8zJ9aGYA/e5W0KW+QvAzfKPr71AeZZ0h//UJ/Idq+drKMpVX0MLWo8mnmnQ==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/discord-utilities@4.0.0':
-    resolution: {integrity: sha512-QAvrKNHgswz+ZX48WqSYpRiRzQcugNXXB1C3fR1qbpTJGd7Ckr2OWyFK88TyOksi3U2isrk8sMriTcAgaIe7Qg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/ratelimits@3.0.0':
+    resolution: {integrity: sha512-tzActQnGDxLLYsIatY3uMi6juh+h9arc0IAwdpSP3Jth04vJ38YudI2g73fD8CLGFxz1c7KDpyhpDpXFV1IWyA==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
-  '@sapphire/discord.js-utilities@7.3.3':
-    resolution: {integrity: sha512-WDj+zjWgNCUSvzYDD0wY3TVeTUseHq0Nhk0wVWxSDjY8z2gFEVcpY7wF8/fbTDWP44LUG5sUQ4haIrIj2OjmkQ==}
-    engines: {node: '>=16.6.0', npm: '>=7.0.0'}
-
-  '@sapphire/duration@1.2.0':
-    resolution: {integrity: sha512-LxjOAFXz81WmrI8XX9YaVcAZDjQj/1p78lZCvkAWZB1nphOwz/D0dU3CBejmhOWx5dO5CszTkLJMNR0xuCK+Zg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
-
-  '@sapphire/framework@5.5.1':
-    resolution: {integrity: sha512-UlEoj3XRjSyGJg1+kD43q5YHfmDDJ1fNN5Ws3OifvgMNhnOrrL1diTjU1ALfLrfUbPuBCJWD1ZfIj/i/J4K9eQ==}
-    engines: {node: '>=v18', npm: '>=7'}
-
-  '@sapphire/lexure@1.1.12':
-    resolution: {integrity: sha512-F7Z3QzRnAZGunRl24/qQMhzRogZU/foumu2EBBunRnQi/o/DLTCwdAbLgJATyPlvJa8N6FrJq0JJwvzM/vXoXg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
-
-  '@sapphire/pieces@4.4.1':
-    resolution: {integrity: sha512-2v49P++RzHGb23bdjSa9u7flkdvhrq94IUO9PneY538TILN5QiMxfaXVK+pDR2YR7jpQYBy9APwtFDes2Svykg==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
-
-  '@sapphire/ratelimits@2.4.11':
-    resolution: {integrity: sha512-O6FNA/P0wxU4Ve9gxL948CoZw7+sSpujyUR2CLyLLCNuNvuFGFxPCJVl5crFVLXMIyBIrc2qk+/H9bsqsyQK1Q==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
-
-  '@sapphire/result@2.8.0':
-    resolution: {integrity: sha512-693yWouX+hR9uJm1Jgq0uSSjbSD3UrblMaxiuGbHPjSwzLCSZTcm0h3kvdVhq3o/yl4+oeAWW3hiaJ0TELuRJQ==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/result@3.1.0':
+    resolution: {integrity: sha512-IhuneH6pgkoueW9VmwS/ro5o2u0YynryQ4wSeFFDhGuBjXf/B+UKbLQjH5zTQ/hluynPqfcBI2KeTsCtrUd9WQ==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/shapeshift@4.0.0':
     resolution: {integrity: sha512-d9dUmWVA7MMiKobL3VpLF8P2aeanRTu6ypG2OIaEv/ZHH/SUQ2iHOVyi5wAPjQ+HmnMuL0whK9ez8I/raWbtIg==}
@@ -431,13 +433,17 @@ packages:
     resolution: {integrity: sha512-xzvBr1Q1c4lCe7i6sRnrofxeO1QTP/LKQ6A6qy0iB4x5yfiSfARMEQEghojzTNALDTcv8En04qYNIco9/K9eZQ==}
     engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
 
-  '@sapphire/stopwatch@1.5.4':
-    resolution: {integrity: sha512-IVI48D2yAz411bSttXyTkBH0p2vhrXoqWLn5loDDSAAEUGkM1r5KNCX2027ifQ8svdoMkUfIGjFueR+satLeWw==}
-    engines: {node: '>=v14.0.0', npm: '>=7.0.0'}
+  '@sapphire/stopwatch@2.0.0':
+    resolution: {integrity: sha512-G2HoCni1jSgCieyzfGbo/ExgzJGZ/mw5M40PzRaHah/r9J65oMJ1D6mpoTAPalcqXvJ1Kj5b0Q3gJFyrl54+MA==}
+    engines: {node: '>=v24.0.0', npm: '>=11.0.0'}
 
   '@sapphire/utilities@3.18.3':
     resolution: {integrity: sha512-Y57/O3lgdf13ezQ4C+KFZKINoQR+OOcQP200sG5imlwcHM7frqez6BwWHujyguodaZjRn7R8W4fMLp4ipDsBPw==}
     engines: {node: '>=v14.0.0'}
+
+  '@sapphire/utilities@4.0.0':
+    resolution: {integrity: sha512-GBM5Caqiw7amBxwbeuXc6asBAZkiRPexXxjN9zX6jD8glpGTvq5zjnDOzeTsNAWhsRpZOc+KeFoWURbImS2Yww==}
+    engines: {node: '>=v24.0.0'}
 
   '@sec-ant/readable-stream@0.4.1':
     resolution: {integrity: sha512-831qok9r2t8AlxLko40y2ebgSDhenenCatLVeW/uBtnHPyhHOvG0C7TvfgecV+wHzIm5KUICgzmVpWS+IMEAeg==}
@@ -1010,6 +1016,9 @@ packages:
 
   discord-api-types@0.38.57:
     resolution: {integrity: sha512-R1CTSSt4RshqCq23j2Xq2ZscvzB4LzG9OB1CYQdKUGdw8Ti/oF/72EEtK2mNpagG/Vj9NcBT7dw9lKLf+Dacfg==}
+
+  discord-api-types@0.38.62:
+    resolution: {integrity: sha512-HaBNBR5/IexJZg4Cvehcvf4jJ1d/0eXkPz0B+qeDTDcgG8t3UAqzRq2Ve9FaJbSbGPHliAAYMEwakSOB0fM79Q==}
 
   discord.js@14.27.0:
     resolution: {integrity: sha512-qHbFlFG2N7y3LjPySYsL6A1+BnX6bkTVgo842EX0CqVPk/KTMwZkojPHEXKsQUpWZNyz5BISNHK1cPpQw0+m4A==}
@@ -1778,6 +1787,16 @@ snapshots:
       ts-mixer: 6.0.4
       tslib: 2.8.1
 
+  '@discordjs/builders@1.15.0':
+    dependencies:
+      '@discordjs/formatters': 0.6.2
+      '@discordjs/util': 1.2.0
+      '@sapphire/shapeshift': 4.0.0
+      discord-api-types: 0.38.57
+      fast-deep-equal: 3.1.3
+      ts-mixer: 6.0.4
+      tslib: 2.8.1
+
   '@discordjs/collection@1.5.3': {}
 
   '@discordjs/collection@2.1.1': {}
@@ -1968,48 +1987,45 @@ snapshots:
     dependencies:
       tslib: 2.8.1
 
-  '@sapphire/discord-utilities@3.5.0':
+  '@sapphire/discord-utilities@5.0.0':
     dependencies:
-      discord-api-types: 0.38.48
+      discord-api-types: 0.38.62
 
-  '@sapphire/discord-utilities@4.0.0':
+  '@sapphire/discord.js-utilities@8.0.0(discord.js@14.27.0)':
     dependencies:
-      discord-api-types: 0.38.48
+      '@sapphire/discord-utilities': 5.0.0
+      '@sapphire/duration': 2.0.0
+      '@sapphire/utilities': 4.0.0
+      discord.js: 14.27.0
 
-  '@sapphire/discord.js-utilities@7.3.3':
+  '@sapphire/duration@2.0.0': {}
+
+  '@sapphire/framework@6.0.0(discord.js@14.27.0)':
     dependencies:
-      '@sapphire/discord-utilities': 3.5.0
-      '@sapphire/duration': 1.2.0
-      '@sapphire/utilities': 3.18.3
-      tslib: 2.8.1
+      '@discordjs/builders': 1.15.0
+      '@sapphire/discord-utilities': 5.0.0
+      '@sapphire/discord.js-utilities': 8.0.0(discord.js@14.27.0)
+      '@sapphire/lexure': 2.0.0
+      '@sapphire/pieces': 5.0.2
+      '@sapphire/ratelimits': 3.0.0
+      '@sapphire/result': 3.1.0
+      '@sapphire/stopwatch': 2.0.0
+      '@sapphire/utilities': 4.0.0
+    transitivePeerDependencies:
+      - discord.js
 
-  '@sapphire/duration@1.2.0': {}
-
-  '@sapphire/framework@5.5.1':
+  '@sapphire/lexure@2.0.0':
     dependencies:
-      '@discordjs/builders': 1.14.1
-      '@sapphire/discord-utilities': 4.0.0
-      '@sapphire/discord.js-utilities': 7.3.3
-      '@sapphire/lexure': 1.1.12
-      '@sapphire/pieces': 4.4.1
-      '@sapphire/ratelimits': 2.4.11
-      '@sapphire/result': 2.8.0
-      '@sapphire/stopwatch': 1.5.4
-      '@sapphire/utilities': 3.18.3
+      '@sapphire/result': 3.1.0
 
-  '@sapphire/lexure@1.1.12':
-    dependencies:
-      '@sapphire/result': 2.8.0
-
-  '@sapphire/pieces@4.4.1':
+  '@sapphire/pieces@5.0.2':
     dependencies:
       '@discordjs/collection': 2.1.1
-      '@sapphire/utilities': 3.18.3
-      tslib: 2.8.1
+      '@sapphire/utilities': 4.0.0
 
-  '@sapphire/ratelimits@2.4.11': {}
+  '@sapphire/ratelimits@3.0.0': {}
 
-  '@sapphire/result@2.8.0': {}
+  '@sapphire/result@3.1.0': {}
 
   '@sapphire/shapeshift@4.0.0':
     dependencies:
@@ -2018,11 +2034,11 @@ snapshots:
 
   '@sapphire/snowflake@3.5.5': {}
 
-  '@sapphire/stopwatch@1.5.4':
-    dependencies:
-      tslib: 2.8.1
+  '@sapphire/stopwatch@2.0.0': {}
 
   '@sapphire/utilities@3.18.3': {}
+
+  '@sapphire/utilities@4.0.0': {}
 
   '@sec-ant/readable-stream@0.4.1': {}
 
@@ -2508,6 +2524,8 @@ snapshots:
   discord-api-types@0.38.48: {}
 
   discord-api-types@0.38.57: {}
+
+  discord-api-types@0.38.62: {}
 
   discord.js@14.27.0:
     dependencies:

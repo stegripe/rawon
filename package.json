@@ -30,7 +30,7 @@
         "@discordjs/voice": "^0.19.2",
         "@puppeteer/browsers": "^3.2.6",
         "@sapphire/decorators": "^6.2.0",
-        "@sapphire/framework": "^5.5.1",
+        "@sapphire/framework": "^6.0.0",
         "@sapphire/utilities": "^3.18.3",
         "@stegripe/command-context": "^1.2.0",
         "@stegripe/pino-logger": "^1.2.0",
