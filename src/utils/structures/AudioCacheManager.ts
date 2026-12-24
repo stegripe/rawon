@@ -13,6 +13,7 @@ import {
 import path from "node:path";
 import process from "node:process";
 import { PassThrough, type Readable } from "node:stream";
+import { pipeline } from "node:stream/promises";
 import { clearInterval, setInterval, setTimeout } from "node:timers";
 import got from "got";
 import { type Rawon } from "../../structures/Rawon.js";
@@ -399,64 +400,39 @@ export class AudioCacheManager {
 
                 this.inProgressProcs.set(key, { stream: httpStream, writeStreamPath: cachePath });
 
-                httpStream.on("error", (err: Error) => {
+                let downloadError: Error | null = null;
+                try {
+                    // Also settles if the stream is destroyed by clearCacheForUrls
+                    await pipeline(httpStream, writeStream);
+                } catch (error) {
+                    downloadError = error as Error;
+                }
+
+                this.inProgressFiles.delete(key);
+                this.inProgressProcs.delete(key);
+
+                if (this.canceledCacheKeys.has(key)) {
+                    this.canceledCacheKeys.delete(key);
+                    rmSync(cachePath, { force: true });
+                } else if (downloadError !== null) {
                     this.client.logger.warn(
-                        `[AudioCacheManager] HTTP pre-cache stream error for ${url.slice(0, 50)}...: ${err.message}`,
+                        `[AudioCacheManager] HTTP pre-cache stream error for ${url.slice(0, 50)}...: ${downloadError.message}`,
                     );
-                    this.inProgressFiles.delete(key);
-                    this.inProgressProcs.delete(key);
+                    rmSync(cachePath, { force: true });
                     this.markFailed(key);
-                    try {
-                        rmSync(cachePath, { force: true });
-                    } catch {}
-                });
-
-                httpStream.pipe(writeStream);
-
-                await new Promise<void>((resolve) => {
-                    writeStream.on("finish", () => {
-                        this.inProgressFiles.delete(key);
-                        this.inProgressProcs.delete(key);
-
-                        if (this.canceledCacheKeys.has(key)) {
-                            this.canceledCacheKeys.delete(key);
-                            try {
-                                rmSync(cachePath, { force: true });
-                            } catch {}
-                            resolve();
-                            return;
-                        }
-
-                        try {
-                            const stats = statSync(cachePath);
-                            if (stats.size >= 1024) {
-                                this.cachedFiles.set(key, {
-                                    path: cachePath,
-                                    lastAccess: Date.now(),
-                                });
-                                this.failedUrls.delete(key);
-                                this.client.logger.debug(
-                                    `[AudioCacheManager] Pre-cached audio for: ${url.slice(0, 50)}...`,
-                                );
-                            } else {
-                                rmSync(cachePath, { force: true });
-                                this.markFailed(key);
-                            }
-                        } catch {
-                            this.markFailed(key);
-                        }
-                        resolve();
+                } else if (statSync(cachePath).size >= 1024) {
+                    this.cachedFiles.set(key, {
+                        path: cachePath,
+                        lastAccess: Date.now(),
                     });
-
-                    writeStream.on("error", () => {
-                        this.inProgressFiles.delete(key);
-                        this.markFailed(key);
-                        try {
-                            rmSync(cachePath, { force: true });
-                        } catch {}
-                        resolve();
-                    });
-                });
+                    this.failedUrls.delete(key);
+                    this.client.logger.debug(
+                        `[AudioCacheManager] Pre-cached audio for: ${url.slice(0, 50)}...`,
+                    );
+                } else {
+                    rmSync(cachePath, { force: true });
+                    this.markFailed(key);
+                }
             } else {
                 const { exec, isBotDetectionError } = await import("../yt-dlp/index.js");
 

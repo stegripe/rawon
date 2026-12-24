@@ -1,4 +1,5 @@
 import { type Buffer } from "node:buffer";
+import { type IncomingHttpHeaders } from "node:http";
 import { type Readable } from "node:stream";
 import { clearTimeout, setTimeout } from "node:timers";
 import got from "got";
@@ -194,7 +195,10 @@ export async function getStream(
                 },
             });
 
-            const response = await new Promise<{ statusCode?: number }>((resolve, reject) => {
+            const response = await new Promise<{
+                statusCode?: number;
+                headers: IncomingHttpHeaders;
+            }>((resolve, reject) => {
                 stream.once("response", resolve);
                 stream.once("error", reject);
             });
@@ -208,6 +212,17 @@ export async function getStream(
                 }
 
                 throw new Error(`Direct media request failed with HTTP ${statusCode}`);
+            }
+
+            // Cached with its own download, as this stream is only read at playback speed.
+            // Without a length it can be an endless stream, such as a radio station.
+            if (
+                enableAudioCache &&
+                !isLive &&
+                seekSeconds === 0 &&
+                response.headers["content-length"] !== undefined
+            ) {
+                void client.audioCache.preCacheUrl(url, true);
             }
 
             return {
