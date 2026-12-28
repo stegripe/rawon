@@ -306,10 +306,7 @@ export type GuildData = {
 
 export type NonAbstractConstructor<Result = unknown> = new (...args: any[]) => Result;
 export type Constructor<Result = unknown> =
-    | NonAbstractConstructor<Result>
-    | (abstract new (
-          ...args: any[]
-      ) => Result);
+    NonAbstractConstructor<Result> | (abstract new (...args: any[]) => Result);
 
 export type MethodDecorator<Target, Result> = (
     target: Target,
