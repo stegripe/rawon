@@ -1,7 +1,7 @@
 FROM node:26-alpine AS build-stage
 
 RUN apk add --no-cache python3 make g++ && \
-    corepack enable && corepack prepare pnpm@10.12.1 --activate
+    npm install -g pnpm@10.12.1
 
 WORKDIR /tmp/build
 
