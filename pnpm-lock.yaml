@@ -97,15 +97,15 @@ importers:
         specifier: 26.6.12
         version: 26.6.12
       rimraf:
-        specifier: ^6.1.6
-        version: 6.1.6
+        specifier: ^6.1.7
+        version: 6.1.7
       typescript:
         specifier: 7.1.2
         version: 7.1.2
     optionalDependencies:
       '@snazzah/davey':
-        specifier: ^0.2.1
-        version: 0.2.1
+        specifier: ^0.2.3
+        version: 0.2.3
 
 packages:
 
@@ -226,8 +226,8 @@ packages:
   '@emnapi/wasi-threads@1.2.3':
     resolution: {integrity: sha512-ELEBe8PsLvvJ6QMr0zLt8ffvOHW/dc1m3CEzNMg7aJUv3bMaoDtw2TXyDAwkYBuroxxuHEwhRTLJSe5sya547g==}
 
-  '@isaacs/nonrecursive-glob-match@1.1.13':
-    resolution: {integrity: sha512-ap2HdFYRGVOtvlEWco4U6rroKG8eFIjVCZPggbCBzctGQ/b/U6AFpfYiQazEkpo7aHxf6e7rJjjuRttbcgCylQ==}
+  '@isaacs/nonrecursive-glob-match@1.1.14':
+    resolution: {integrity: sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==}
 
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
@@ -472,8 +472,8 @@ packages:
     cpu: [arm]
     os: [android]
 
-  '@snazzah/davey-android-arm-eabi@0.2.1':
-    resolution: {integrity: sha512-LLzP595NbEEBgRgUGkKD5OtTyr09z/TehfA8w/4nCfHir+1kvMLm//fSgczniOaJC/U9QPPwsVPxEXZy3EYtxA==}
+  '@snazzah/davey-android-arm-eabi@0.2.3':
+    resolution: {integrity: sha512-CJw/CpEnOVOSmeL42XCYESaYNUxF1kqCSSRW3kq0IfQATT1WpHE0i+vxL16jW2U6P3/h4VQ+ghHt8ItbVGUMDw==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [android]
@@ -484,8 +484,8 @@ packages:
     cpu: [arm64]
     os: [android]
 
-  '@snazzah/davey-android-arm64@0.2.1':
-    resolution: {integrity: sha512-T7cj1ylba+P3DlvSG6TownRWCR/sk08T/uSI3wshf0Clbv7usNFPbKxpWvOi16tudtvjtw9baQ5Ccjbl7V+qWA==}
+  '@snazzah/davey-android-arm64@0.2.3':
+    resolution: {integrity: sha512-t6dsPYU5aL0ceN9HmGxkqLfyC6TEECokmmDP08oMjo6XNbwDGbnuN3apepOaVJwGzcZcs7Q2GZVgIzQLR7Epwg==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [android]
@@ -496,8 +496,8 @@ packages:
     cpu: [arm64]
     os: [darwin]
 
-  '@snazzah/davey-darwin-arm64@0.2.1':
-    resolution: {integrity: sha512-8zqAcJ035RxbI3Q1ET60boOoQldCZv4HEZN4gWquHqRhPhENrB9dUnt1ouxgxA5Ip7GWhHVbRR1+kgaLBON7Kg==}
+  '@snazzah/davey-darwin-arm64@0.2.3':
+    resolution: {integrity: sha512-rXENNGMyk9FduRn279jBjlVgjeiVpQ6+hR6TWmOyyKeM1dmJfHxuz1BHVxcVcF/S9DsbfSbqwgUe/qIr7Rtf6g==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [darwin]
@@ -508,8 +508,8 @@ packages:
     cpu: [x64]
     os: [darwin]
 
-  '@snazzah/davey-darwin-x64@0.2.1':
-    resolution: {integrity: sha512-jfEqKelGGK7Ee7wJVHMF5J1gidbrCvw8ZfJfYu9jfXQzKGbkIpj9izh2qjb5RljTMF5XJ1pa6XJTZ6AJbFeh2Q==}
+  '@snazzah/davey-darwin-x64@0.2.3':
+    resolution: {integrity: sha512-pw4x61q55G+gV5SfjOQ3VyRHyOD0O9jXQebOwuhtS6Il9un7Wbu1rm5hckVTKddxsbuc/v4GxI4oIAy0q9mvMA==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [darwin]
@@ -520,8 +520,8 @@ packages:
     cpu: [x64]
     os: [freebsd]
 
-  '@snazzah/davey-freebsd-x64@0.2.1':
-    resolution: {integrity: sha512-gMufdm10LYutHNyQOTPifvjFI1jlko3qyFl1dGJ/DIPKqaD+8TRnAWbd+rLETw56LxwSvMG+5uqKChphx0Rcsg==}
+  '@snazzah/davey-freebsd-x64@0.2.3':
+    resolution: {integrity: sha512-vr1QRbwJhx0xbudebC3Stp/kpDntQhWLr0BojW66vgE3kfyP3miMF+mxVpgROWfLZxA2pqiFieZ5eDIaQ+0wIw==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [freebsd]
@@ -532,8 +532,8 @@ packages:
     cpu: [arm]
     os: [linux]
 
-  '@snazzah/davey-linux-arm-gnueabihf@0.2.1':
-    resolution: {integrity: sha512-ZaUojFi9DWmRiy5ppd8lUI3+dA49Rale4odhMr6Eie5NBQGJwReJK+w1wz3DyNxlF6PUDzUknl/9y19O0FjApg==}
+  '@snazzah/davey-linux-arm-gnueabihf@0.2.3':
+    resolution: {integrity: sha512-/vmLdbXYw57ibg8nt0p/CnouRZl/Mt4o6sGmN6BA5HE3Fe0HQeUN33NX85zrNaPusQZs+aViRuIcwjenaeWa4Q==}
     engines: {node: '>= 10'}
     cpu: [arm]
     os: [linux]
@@ -545,8 +545,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@snazzah/davey-linux-arm64-gnu@0.2.1':
-    resolution: {integrity: sha512-0ofq5+00P0PeH207vWmTr9XKdI+Gqfshf/dLCQgZ+7saMZHrHHS9Cz2XZDmvcd/SmB8x7aFWU/06twJwjm63Tg==}
+  '@snazzah/davey-linux-arm64-gnu@0.2.3':
+    resolution: {integrity: sha512-o1XjrLOsiKSfO4wVQDGBdvJKooJXnEC5Yi3ii6suL9F8oefwB31V6B4NeLPQByXfl6LNoeLoRZX9JTIA0nrQAw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
@@ -559,8 +559,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@snazzah/davey-linux-arm64-musl@0.2.1':
-    resolution: {integrity: sha512-Ttbs8/BHD+h9Goi4CkFf1kiuIfoMGL108uvfxsdAVzoZRhDD7q6KCJ9JFXpJcYlcKzhVhNAeJbWQn6vs2tZ54A==}
+  '@snazzah/davey-linux-arm64-musl@0.2.3':
+    resolution: {integrity: sha512-BslLE8D5OqDItD9J2rhvkmDzR6/8KIhX8VJkX/La2LhW4XMrCrKr4xVavaslodIDO54Sg2WDbwu4Uo9Ki7EoIw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [linux]
@@ -573,8 +573,8 @@ packages:
     os: [linux]
     libc: [glibc]
 
-  '@snazzah/davey-linux-x64-gnu@0.2.1':
-    resolution: {integrity: sha512-fjNQtvxhLiBjEmrvfs0ybkxts8/HQSVZ5HN0ArukfRX4oR7ULGF6kXuBxbEmprYiqDRIBd4ZR4KFA1kZJdi9Hw==}
+  '@snazzah/davey-linux-x64-gnu@0.2.3':
+    resolution: {integrity: sha512-K+K+TL6PMbK7wgKZD3d/dfgL2+sifWLg9UJuH/w3EhC+tpO1n7rx2ZLO5d93/KAuWIIoE7+wWJOuoqKzLL1qPg==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
@@ -587,8 +587,8 @@ packages:
     os: [linux]
     libc: [musl]
 
-  '@snazzah/davey-linux-x64-musl@0.2.1':
-    resolution: {integrity: sha512-xXgRGQDNECA7clxwYu1THUpW3CHusJ2F4o/ebbb+fYPAZfR0/fmaMTgRfHXunAfp4ZEl+u6c+0SbTLKY6nCEYQ==}
+  '@snazzah/davey-linux-x64-musl@0.2.3':
+    resolution: {integrity: sha512-jFj2GKlZWBqacbW/N3sabOC30KSOMtO21a8lw2gRJrEMa5Q/YCPxNQwTydwAUtxmtqMNpS81Et1to0/opb7h2g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [linux]
@@ -599,8 +599,8 @@ packages:
     engines: {node: '>=14.0.0'}
     cpu: [wasm32]
 
-  '@snazzah/davey-wasm32-wasi@0.2.1':
-    resolution: {integrity: sha512-dhgJ6c8gmWEFKsYt+fRefleeYn291VtYkQ2a2sjxgaS4PR6+8+oJbaWnOqwTqo6ebBo7ukzC8hObLA1UBzFgyQ==}
+  '@snazzah/davey-wasm32-wasi@0.2.3':
+    resolution: {integrity: sha512-K+mMaDk8RZ1qCMqM19xibJ/+ePA+XgiwuVJGMb60HVTgGVedPzbWRWbj1UMKAtO/XPn2Q1Wvxos7I29fItvtCw==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=23.5.0}
     cpu: [wasm32]
 
@@ -610,8 +610,8 @@ packages:
     cpu: [arm64]
     os: [win32]
 
-  '@snazzah/davey-win32-arm64-msvc@0.2.1':
-    resolution: {integrity: sha512-/5BOK2gmrRUzOSGe0e084+90IxRhrk2OAARRZXDWa4iAe9IsPFBUFd0YMgx/ZTrcqMnq8VpGV1AMuTAEaqaE8A==}
+  '@snazzah/davey-win32-arm64-msvc@0.2.3':
+    resolution: {integrity: sha512-+lnKCljwndSZMMhNFreF54DtS/X6d/i2vwhXLYTGN50R63iZpCTg7i3wl9PV25fGpbS5teO5JDgvNonDXkluFw==}
     engines: {node: '>= 10'}
     cpu: [arm64]
     os: [win32]
@@ -622,8 +622,8 @@ packages:
     cpu: [ia32]
     os: [win32]
 
-  '@snazzah/davey-win32-ia32-msvc@0.2.1':
-    resolution: {integrity: sha512-CPx3EvqCzpn4ttc8S48B46npDHHhSictsnKPyiCs1XtXLFjJQnsWSqg7JYNB5TBtuavtfwVAd52y9JuJtenLDA==}
+  '@snazzah/davey-win32-ia32-msvc@0.2.3':
+    resolution: {integrity: sha512-RbmOZ0OSUWUvOiE7gohczYzeIvlHgMs+Olzq1STRzEmvmSx3eF0D6WAkUg7CWQp7IGXQ5HTql6Jzc2MYcQOSEw==}
     engines: {node: '>= 10'}
     cpu: [ia32]
     os: [win32]
@@ -634,8 +634,8 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@snazzah/davey-win32-x64-msvc@0.2.1':
-    resolution: {integrity: sha512-4LdXfVc7SyzsqatfumQFV/iRGSqxUndVKBoVg1bT1BD3WNRNRJT9CwVgwpVKbuACN9P6zhpUFQGYaX/k1AZP3g==}
+  '@snazzah/davey-win32-x64-msvc@0.2.3':
+    resolution: {integrity: sha512-fpyqcvHkxO7NfTlABfZAFSo58xCurdELcsiO2xXIf4E2Wo40HW5mCGawmo10ZGkgq3LVj28DmVaGBNwJne4g5g==}
     engines: {node: '>= 10'}
     cpu: [x64]
     os: [win32]
@@ -644,8 +644,8 @@ packages:
     resolution: {integrity: sha512-V+NlX5931RwVamZhhEfZekMdcvXDKdMAmHW1AuGaykVQsNyBOq3bpmGpoKRBDCYgFWKIufJ0Dcg3m4cYhvUy6g==}
     engines: {node: '>= 10'}
 
-  '@snazzah/davey@0.2.1':
-    resolution: {integrity: sha512-vUQU6RrJHljccHGnAnzfAJjYFVTD3QPUCaeNKfqIzvwUDwk9NFeTAoediceYVbZKL1R8UrO6F9P1FsPbPnNhEA==}
+  '@snazzah/davey@0.2.3':
+    resolution: {integrity: sha512-AjGbkOrGhqgo17HxRvIhy5RyJEHxymcMWqSFGcXKSbSgcpdvHLG8bybhaVSfrs+ZVCPf7zHeYU3kHezvLoc2BA==}
     engines: {node: '>= 10'}
 
   '@stegripe/biomejs-config@1.1.0':
@@ -1237,8 +1237,8 @@ packages:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
 
-  glob@15.0.17:
-    resolution: {integrity: sha512-ZClFXPgIQl/n2mIs2fLmWdbzqW73zXTxz3woo0+UkRHC+eN3HqP/y52rWgDtjjXdTJr/lG8gbExvZBAQKWvLHw==}
+  glob@15.0.19:
+    resolution: {integrity: sha512-klfcn3NaIa3/5dgz/1N6tNPZM9MmJEM0i/zTgX1LELogMMDRN8vbWdeuJ8Z6kg2wrQHZ93nTOwvkTqciLPfuPw==}
     engines: {node: 20 || >=22}
 
   got@14.6.6:
@@ -1375,8 +1375,8 @@ packages:
     resolution: {integrity: sha512-e5ISH9xMYU0DzrT+jl8q2ze9D6eWBto+I8CNpe+VI+K2J/F/k3PdkdTdz4wvGVH4NTpo+NRYTVIuMQEMMcsLqg==}
     engines: {node: ^12.20.0 || ^14.13.1 || >=16.0.0}
 
-  minimatch@11.0.28:
-    resolution: {integrity: sha512-jtXG/cRrI1RoEbBqbbMYLA/+rXk52vFbsbo5wW4+YnBnUwhQHbVT0/mPgdfwTlKq2m2MGRrWKELY/UomAaL0VQ==}
+  minimatch@11.0.30:
+    resolution: {integrity: sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==}
     engines: {node: 20 || >=22}
 
   minimatch@9.0.9:
@@ -1463,8 +1463,8 @@ packages:
     resolution: {integrity: sha512-haREypq7xkM7ErfgIyA0z+Bj4AGKlMSdlQE2jvJo6huWD1EdkKYV+G/T4nq0YEF2vgTT8kqMFKo1uHn950r4SQ==}
     engines: {node: '>=12'}
 
-  path-scurry@4.1.6:
-    resolution: {integrity: sha512-s/ShmLvkGuw2IJ86bTLN+/CdttmMGWtmRjpgeaWCgisossA+iAxvIGuwaQvmTjNap7GXDgoN6Dan+X9G7z8I1g==}
+  path-scurry@4.1.8:
+    resolution: {integrity: sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==}
     engines: {node: 20 || >=22}
 
   pend@1.2.0:
@@ -1552,8 +1552,8 @@ packages:
     resolution: {integrity: sha512-cGk8IbWEAnaCpdAt1BHzJ3Ahz5ewDJa0KseTsE3qIRMJ3C698W8psM7byCeWVpd/Ha7FUYzuRVzXoKoM6nRUbA==}
     engines: {node: '>=20'}
 
-  rimraf@6.1.6:
-    resolution: {integrity: sha512-pM3zwgzD1R0teSBwc/fPtyCmfdrU/xz6eS/3zK0obbTmDV1Pg50ep2qnSiXO4On71AMBgsSSrnET5U12OtYdlw==}
+  rimraf@6.1.7:
+    resolution: {integrity: sha512-8teZyUZp1sTo/leSqn0t5ok9SxRS7Lxrdsu5J0fwu5jw4kOyzYV1LOAkO+CqmEuwvVxJPBwYsq2FCM3SiehO3w==}
     engines: {node: 20 || >=22}
     hasBin: true
 
@@ -1966,7 +1966,7 @@ snapshots:
       tslib: 2.9.1
     optional: true
 
-  '@isaacs/nonrecursive-glob-match@1.1.13': {}
+  '@isaacs/nonrecursive-glob-match@1.1.14': {}
 
   '@keyv/serialize@1.1.1': {}
 
@@ -2156,61 +2156,61 @@ snapshots:
   '@snazzah/davey-android-arm-eabi@0.1.12':
     optional: true
 
-  '@snazzah/davey-android-arm-eabi@0.2.1':
+  '@snazzah/davey-android-arm-eabi@0.2.3':
     optional: true
 
   '@snazzah/davey-android-arm64@0.1.12':
     optional: true
 
-  '@snazzah/davey-android-arm64@0.2.1':
+  '@snazzah/davey-android-arm64@0.2.3':
     optional: true
 
   '@snazzah/davey-darwin-arm64@0.1.12':
     optional: true
 
-  '@snazzah/davey-darwin-arm64@0.2.1':
+  '@snazzah/davey-darwin-arm64@0.2.3':
     optional: true
 
   '@snazzah/davey-darwin-x64@0.1.12':
     optional: true
 
-  '@snazzah/davey-darwin-x64@0.2.1':
+  '@snazzah/davey-darwin-x64@0.2.3':
     optional: true
 
   '@snazzah/davey-freebsd-x64@0.1.12':
     optional: true
 
-  '@snazzah/davey-freebsd-x64@0.2.1':
+  '@snazzah/davey-freebsd-x64@0.2.3':
     optional: true
 
   '@snazzah/davey-linux-arm-gnueabihf@0.1.12':
     optional: true
 
-  '@snazzah/davey-linux-arm-gnueabihf@0.2.1':
+  '@snazzah/davey-linux-arm-gnueabihf@0.2.3':
     optional: true
 
   '@snazzah/davey-linux-arm64-gnu@0.1.12':
     optional: true
 
-  '@snazzah/davey-linux-arm64-gnu@0.2.1':
+  '@snazzah/davey-linux-arm64-gnu@0.2.3':
     optional: true
 
   '@snazzah/davey-linux-arm64-musl@0.1.12':
     optional: true
 
-  '@snazzah/davey-linux-arm64-musl@0.2.1':
+  '@snazzah/davey-linux-arm64-musl@0.2.3':
     optional: true
 
   '@snazzah/davey-linux-x64-gnu@0.1.12':
     optional: true
 
-  '@snazzah/davey-linux-x64-gnu@0.2.1':
+  '@snazzah/davey-linux-x64-gnu@0.2.3':
     optional: true
 
   '@snazzah/davey-linux-x64-musl@0.1.12':
     optional: true
 
-  '@snazzah/davey-linux-x64-musl@0.2.1':
+  '@snazzah/davey-linux-x64-musl@0.2.3':
     optional: true
 
   '@snazzah/davey-wasm32-wasi@0.1.12(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
@@ -2221,7 +2221,7 @@ snapshots:
       - '@emnapi/runtime'
     optional: true
 
-  '@snazzah/davey-wasm32-wasi@0.2.1':
+  '@snazzah/davey-wasm32-wasi@0.2.3':
     dependencies:
       '@emnapi/core': 1.11.3
       '@emnapi/runtime': 1.11.3
@@ -2231,19 +2231,19 @@ snapshots:
   '@snazzah/davey-win32-arm64-msvc@0.1.12':
     optional: true
 
-  '@snazzah/davey-win32-arm64-msvc@0.2.1':
+  '@snazzah/davey-win32-arm64-msvc@0.2.3':
     optional: true
 
   '@snazzah/davey-win32-ia32-msvc@0.1.12':
     optional: true
 
-  '@snazzah/davey-win32-ia32-msvc@0.2.1':
+  '@snazzah/davey-win32-ia32-msvc@0.2.3':
     optional: true
 
   '@snazzah/davey-win32-x64-msvc@0.1.12':
     optional: true
 
-  '@snazzah/davey-win32-x64-msvc@0.2.1':
+  '@snazzah/davey-win32-x64-msvc@0.2.3':
     optional: true
 
   '@snazzah/davey@0.1.12(@emnapi/core@1.11.3)(@emnapi/runtime@1.11.3)':
@@ -2266,22 +2266,22 @@ snapshots:
       - '@emnapi/core'
       - '@emnapi/runtime'
 
-  '@snazzah/davey@0.2.1':
+  '@snazzah/davey@0.2.3':
     optionalDependencies:
-      '@snazzah/davey-android-arm-eabi': 0.2.1
-      '@snazzah/davey-android-arm64': 0.2.1
-      '@snazzah/davey-darwin-arm64': 0.2.1
-      '@snazzah/davey-darwin-x64': 0.2.1
-      '@snazzah/davey-freebsd-x64': 0.2.1
-      '@snazzah/davey-linux-arm-gnueabihf': 0.2.1
-      '@snazzah/davey-linux-arm64-gnu': 0.2.1
-      '@snazzah/davey-linux-arm64-musl': 0.2.1
-      '@snazzah/davey-linux-x64-gnu': 0.2.1
-      '@snazzah/davey-linux-x64-musl': 0.2.1
-      '@snazzah/davey-wasm32-wasi': 0.2.1
-      '@snazzah/davey-win32-arm64-msvc': 0.2.1
-      '@snazzah/davey-win32-ia32-msvc': 0.2.1
-      '@snazzah/davey-win32-x64-msvc': 0.2.1
+      '@snazzah/davey-android-arm-eabi': 0.2.3
+      '@snazzah/davey-android-arm64': 0.2.3
+      '@snazzah/davey-darwin-arm64': 0.2.3
+      '@snazzah/davey-darwin-x64': 0.2.3
+      '@snazzah/davey-freebsd-x64': 0.2.3
+      '@snazzah/davey-linux-arm-gnueabihf': 0.2.3
+      '@snazzah/davey-linux-arm64-gnu': 0.2.3
+      '@snazzah/davey-linux-arm64-musl': 0.2.3
+      '@snazzah/davey-linux-x64-gnu': 0.2.3
+      '@snazzah/davey-linux-x64-musl': 0.2.3
+      '@snazzah/davey-wasm32-wasi': 0.2.3
+      '@snazzah/davey-win32-arm64-msvc': 0.2.3
+      '@snazzah/davey-win32-ia32-msvc': 0.2.3
+      '@snazzah/davey-win32-x64-msvc': 0.2.3
     optional: true
 
   '@stegripe/biomejs-config@1.1.0': {}
@@ -2828,10 +2828,10 @@ snapshots:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
 
-  glob@15.0.17:
+  glob@15.0.19:
     dependencies:
-      minimatch: 11.0.28
-      path-scurry: 4.1.6
+      minimatch: 11.0.30
+      path-scurry: 4.1.8
 
   got@14.6.6:
     dependencies:
@@ -2958,9 +2958,9 @@ snapshots:
 
   mimic-response@4.0.0: {}
 
-  minimatch@11.0.28:
+  minimatch@11.0.30:
     dependencies:
-      '@isaacs/nonrecursive-glob-match': 1.1.13
+      '@isaacs/nonrecursive-glob-match': 1.1.14
       brace-expansion: 5.1.6
 
   minimatch@9.0.9:
@@ -3022,7 +3022,7 @@ snapshots:
 
   path-key@4.0.0: {}
 
-  path-scurry@4.1.6: {}
+  path-scurry@4.1.8: {}
 
   pend@1.2.0: {}
 
@@ -3132,9 +3132,9 @@ snapshots:
     dependencies:
       lowercase-keys: 3.0.0
 
-  rimraf@6.1.6:
+  rimraf@6.1.7:
     dependencies:
-      glob: 15.0.17
+      glob: 15.0.19
       package-json-from-dist: 1.0.1
 
   safe-buffer@5.2.1: {}
