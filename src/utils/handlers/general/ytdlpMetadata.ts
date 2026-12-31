@@ -12,6 +12,7 @@ import {
     shouldKeepExistingThumbnail,
 } from "../../functions/getMaxResThumbnail.js";
 import ytdl from "../../yt-dlp/index.js";
+import { readDirectMediaSong } from "./directMediaMetadata.js";
 import { searchYouTubeMusic } from "./youtubeMusicSearch.js";
 
 const YOUTUBE_VIDEO_ID_PATTERN = /^[\w-]{11}$/u;
@@ -297,6 +298,11 @@ export async function resolveExtractorUrl(
 }
 
 export async function resolveUnknownUrl(url: string): Promise<SearchTrackResult> {
+    const directMediaSong = await readDirectMediaSong(url);
+    if (directMediaSong !== undefined) {
+        return { type: "results", items: [directMediaSong] };
+    }
+
     try {
         return await resolveExtractorUrl(url, "unknown");
     } catch {
